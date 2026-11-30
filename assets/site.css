@@ -436,3 +436,27 @@
 .pano-medya-site .track-link:hover{border-color:#e6cf9e;color:#fff}
 .pano-medya-site .footer-track{color:#e6cf9e;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid rgba(218,190,139,.45);padding-bottom:4px}
 @media(max-width:520px){.pano-medya-site .topbar{gap:10px}.pano-medya-site .track-link{font-size:8px;padding:8px 9px}.pano-medya-site .social{gap:6px}}
+
+
+/* Full-viewport maintenance layout: prevent theme/container width constraints and white body gutters. */
+body.pano-medya-maintenance,
+html:has(body.pano-medya-maintenance) {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-height: 100% !important;
+  background: #100f0d !important;
+}
+body.pano-medya-maintenance {
+  overflow-x: hidden !important;
+}
+body.pano-medya-maintenance .pano-medya-site {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 100vh;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #100f0d;
+  color: #f4eee3;
+}
