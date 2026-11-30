@@ -1,14 +1,16 @@
 PANO MEDYA WEB TASARIMI – WORDPRESS EKLENTİSİ
 
+Yönetim:
+- WordPress yönetici araç çubuğunun üst kısmında kamera simgeli “Pano Medya: AKTİF/PASİF” bağlantısı bulunur. Tıklayarak bakım modunu açıp kapatabilirsiniz.
+- Ayarlar > Pano Medya sayfasından bakım modu durumunu değiştirebilir ve ana sayfanın HTML içeriğini düzenleyebilirsiniz.
+- Bakım modu kapalıyken normal WordPress siteniz ziyaretçilere gösterilir.
+- Bakım modu açıkken ziyaretçiler Pano Medya sayfasını görür. Yönetici kullanıcılar normal siteyi görmeye devam eder.
+- /takip/ adresi bakım modundan muaftır; wp-admin, AJAX ve REST istekleri de etkilenmez.
+
 Kurulum:
-1. WordPress yönetim panelinde Eklentiler > Yeni Eklenti > Eklenti Yükle bölümüne girin.
-2. pano-medya-wordpress.zip dosyasını yükleyin ve etkinleştirin.
-3. Sayfalar > Yeni Ekle bölümünden örneğin “Ana Sayfa” adında bir sayfa oluşturun.
-4. Sayfa içeriğine [pano_medya] kısa kodunu tek başına ekleyin.
-5. Sayfa şablonunu temanız destekliyorsa “Tam genişlik / Full Width” veya “Canvas / Blank” seçin.
-6. Ayarlar > Okuma bölümünden bu sayfayı ana sayfa olarak seçin.
+1. Eklentiler > Yeni Eklenti > Eklenti Yükle bölümünden ZIP dosyasını yükleyin.
+2. Eklentiyi etkinleştirin.
+3. İsteğe bağlı olarak sayfalarda [pano_medya] kısa kodunu kullanın.
 
-Çekim Takip:
-Tasarımın üst bölümüne ve alt bilgisine https://panomedya.com.tr/takip/ adresine giden “Çekim Takip” bağlantısı eklenmiştir. Eklenti /takip/ adresini engellemez, yönlendirmez veya erişim kurallarını değiştirmez. Sayfanın sunucu/WordPress tarafında ayrıca parola ya da üyelik kısıtlaması varsa bu kısıtlama hosting veya ilgili eklentiden yönetilmelidir.
-
-Not: Tasarım, tema içeriğinin içine kısa kod olarak eklenir. En iyi sonuç için sayfada tam genişlik veya boş sayfa şablonu kullanın. Mevcut WordPress tema başlığı/altbilgisi gösteriliyorsa bunları sayfa şablonundan kapatın.
+Not:
+HTML editöründe script gibi bazı kodların kaydedilmesi, WordPress hesabınızın unfiltered_html yetkisine bağlıdır. Herhangi bir güncellemeden önce sitenizin yedeğini alın.
