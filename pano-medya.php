@@ -2,14 +2,14 @@
 /**
  * Plugin Name: Pano Medya Web Tasarımı
  * Description: Pano Medya ana sayfa tasarımı, bakım modu ve yönetilebilir HTML editörü.
- * Version: 1.1.1
+ * Version: 1.1.2
  * Author: Pano Medya
  * Text Domain: pano-medya
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 final class Pano_Medya_Web_Plugin {
-    const VERSION = '1.1.1';
+    const VERSION = '1.1.2';
     const OPTION_ENABLED = 'pano_medya_maintenance_enabled';
     const OPTION_HTML = 'pano_medya_custom_html';
 
