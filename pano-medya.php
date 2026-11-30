@@ -83,7 +83,8 @@ final class Pano_Medya_Web_Plugin {
         $html = get_option( self::OPTION_HTML, '' );
         if ( '' === $html ) {
             $file = plugin_dir_path( __FILE__ ) . 'templates/site-content.php';
-            $html = is_readable( $file ) ? file_get_contents( $file ) : '';
+            $html = is_readable( $file ) ? file_get_contents( $file ) : ''; 
+            $html = preg_replace( '/^<\\?php.*?\\?>\\s*/s', '', $html, 1 );
         }
         ?>
         <div class="wrap">
