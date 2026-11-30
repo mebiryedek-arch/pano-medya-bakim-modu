@@ -1,5 +1,6 @@
 
-    document.getElementById('pano-medya-year').textContent = new Date().getFullYear();
+    const yearNode = document.getElementById('pano-medya-year');
+    if (yearNode) yearNode.textContent = new Date().getFullYear();
     const revealItems = document.querySelectorAll('.pano-medya-site .reveal');
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver(entries => {
