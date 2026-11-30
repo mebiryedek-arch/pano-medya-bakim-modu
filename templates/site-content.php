@@ -94,7 +94,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 </section>
 </main>
 <footer>
-<a class="footer-track" href="https://panomedya.com.tr/takip/">Çekim Takip</a><div class="footer-brand">Pano Medya · Photography</div>
+<div class="footer-brand">Pano Medya · Photography</div>
 <div>© <span id="pano-medya-year"></span> Pano Medya. Tüm hakları saklıdır.</div>
 <div>Ankara &amp; Çevre İller</div>
 </footer>
